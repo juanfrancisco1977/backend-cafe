@@ -22935,7 +22935,7 @@ if(typeof print=="function"){print(a)
 return}throw"Unable to print message: "+String(a)},
 aq0(){var s,r=$.vT().CM$
 r===$&&A.b()
-r.o1$="https://stics-clinica.onrender.com/api"
+r.o1$="https://recursos-clinica-abd6ba527216.herokuapp.com"
 s=A.ch(J.bg($.rY.aB().a,"token"))
 r.sOE(0,A.ay(["x-token",s==null?"":s],t.N,t.z))},
 qP(a){return A.aDn(a)},
